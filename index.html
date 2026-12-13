@@ -1,485 +1,389 @@
-
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
-
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>LUXE HOTEL | Luxury Experience</title>
-
-    <link rel="stylesheet" href="style.css">
+    <title>SPACE TECH | Beyond Imagination</title>
+    <!-- SPACE TECH - LINK PREVIEW -->
+    <meta name="description" content="SPACE TECH - Laser engraving and 3D printing in Baqubah. Custom gifts, names and designs made just for you.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="SPACE TECH | Beyond Imagination">
+    <meta property="og:description" content="Laser engraving and 3D printing. Custom gifts, names and designs made just for you.">
+    <meta property="og:url" content="https://pastaode-cloud.github.io/space-tech/">
+    <meta name="theme-color" content="#050505">
+    <!-- ARABIC FONT -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
-
-<!-- LUXE HOTEL PRELOADER -->
-
-<div class="preloader" id="preloader">
-
-    <div class="preloader-content">
-
-        <h1>LUXE HOTEL</h1>
-
-        <p>EXPERIENCE TRUE LUXURY</p>
-
-        <div class="loader-line">
-            <span></span>
-        </div>
-
-    </div>
-
-</div>
-
-    <!-- HEADER -->
+    <canvas id="particle-canvas"></canvas>
 
     <header>
-        <h1>LUXE HOTEL</h1>
+        <h2 class="logo">SPACE<span>TECH</span></h2>
 
         <nav>
-            <a href="#home">الرئيسية</a>
-            <a href="#rooms">الغرف</a>
-            <a href="#services">الخدمات</a>
-            <a href="#contact">اتصل بنا</a>
+            <a href="#home" data-i18n="nav.home">Home</a>
+            <a href="#products" data-i18n="nav.products">Products</a>
+            <a href="#gallery" data-i18n="nav.gallery">Gallery</a>
+            <a href="#process" data-i18n="nav.process">How We Work</a>
+            <a href="#about" data-i18n="nav.about">About</a>
+            <a href="#contact" data-i18n="nav.contact">Contact</a>
         </nav>
+
+        <div class="header-actions">
+            <button class="lang-btn" id="langToggle" type="button">عربي</button>
+            <button class="menu-btn" data-i18n="header.explore">Explore</button>
+        </div>
     </header>
 
-    <!-- HERO SECTION -->
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="subtitle" data-i18n="hero.sub">THE FUTURE STARTS HERE</p>
 
-    <main id="home" class="hero">
+                <h1 data-i18n-html="hero.title">BEYOND<br><span>IMAGINATION</span></h1>
 
-        <div class="hero-content">
+                <p class="description" data-i18n="hero.desc">
+                    We transform creative ideas into extraordinary
+                    products through technology and innovation.
+                </p>
 
-            <span class="subtitle">WELCOME TO LUXE HOTEL</span>
+                <a href="#products" class="explore-btn" data-i18n="hero.cta">
+                    DISCOVER OUR WORLD →
+                </a>
+            </div>
 
-            <h2>حيث تبدأ الفخامة</h2>
+            <div class="hero-glow"></div>
+        </section>
 
-            <p>
-                اكتشف تجربة إقامة استثنائية
-                تجمع بين الراحة والأناقة.
-            </p>
+<section class="about" id="about">
 
-            <a href="#rooms" class="hero-btn">
-                اكتشف غرفنا
-            </a>
+    <div class="about-content">
 
+        <p class="section-tag" data-i18n="about.tag">WHO WE ARE</p>
+
+        <h2 data-i18n-html="about.title">INNOVATION HAS<br>
+            <span>NO LIMITS.</span>
+        </h2>
+
+        <p data-i18n="about.text">
+            SPACE TECH is a creative technology project
+            built to transform imagination into reality.
+            We combine design, technology and innovation
+            to create something extraordinary.
+        </p>
+
+        <a href="#contact" class="explore-btn" data-i18n="about.cta">
+            DISCOVER OUR VISION →
+        </a>
+
+    </div>
+
+    <div class="about-visual">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="orbit-core">ST</div>
+    </div>
+
+</section>
+
+
+     
+<section class="products" id="products">
+
+    <div class="products-heading">
+        <p data-i18n="products.tag">OUR UNIVERSE</p>
+        <h2 data-i18n="products.title">CREATE WITHOUT LIMITS</h2>
+        <span data-i18n="products.sub">Discover a new dimension of creativity.</span>
+    </div>
+
+    <div class="product-grid">
+
+        <div class="product-card">
+            <div class="card-number" data-i18n="card1.num">01 / COLLECTION</div>
+            <div class="product-icon">
+    <div class="crystal"></div>
+</div>
+            <h3 data-i18n="card1.title">DESIGN</h3>
+            <p data-i18n="card1.text">Where imagination becomes reality.</p>
+            <a href="#" class="product-open" data-product="design" data-i18n="card.explore">
+    EXPLORE ↗
+</a>
         </div>
 
-        <div class="hero-bottom">
-            <span>EXCEPTIONAL HOSPITALITY</span>
-            <span>IRAQ · LUXURY EXPERIENCE</span>
+        <div class="product-card">
+            <div class="card-number" data-i18n="card2.num">02 / COLLECTION</div>
+            
+<div class="product-icon">
+    <div class="energy-ring"></div>
+</div>
+
+            <h3 data-i18n="card2.title">TECHNOLOGY</h3>
+            <p data-i18n="card2.text">Innovation beyond ordinary limits.</p>
+            <a href="#" class="product-open" data-product="technology" data-i18n="card.explore">
+    EXPLORE ↗
+</a>
         </div>
 
+        <div class="product-card">
+            <div class="card-number" data-i18n="card3.num">03 / COLLECTION</div>
+            
+<div class="product-icon">
+    <div class="energy-cube">
+        <div class="cube-face front"></div>
+        <div class="cube-face back"></div>
+        <div class="cube-face right"></div>
+        <div class="cube-face left"></div>
+        <div class="cube-face top"></div>
+        <div class="cube-face bottom"></div>
+    </div>
+</div>
+
+            <h3 data-i18n="card3.title">CREATION</h3>
+            <p data-i18n="card3.text">Turning bold ideas into objects.</p>
+            <a href="#" class="product-open" data-product="creation" data-i18n="card.explore">
+    EXPLORE ↗
+</a>
+        </div>
+
+    </div>
+
+</section>
+<!-- SPACE TECH - WORKS GALLERY -->
+<section class="gallery" id="gallery">
+
+    <div class="gallery-heading">
+        <p data-i18n="gallery.tag">OUR WORK</p>
+        <h2 data-i18n="gallery.title">CRAFTED IN DETAIL</h2>
+        <span data-i18n="gallery.sub">Laser engraving and 3D printing, made just for you.</span>
+    </div>
+
+    <div class="gallery-grid">
+
+        <!-- PRODUCT 1: RAVEN SKULL PENDANT (two photos, auto slideshow) -->
+        <div class="work-card">
+            <div class="work-photo">
+                <img src="images/pendant.png" alt="Raven Skull Pendant" class="slide slide-a">
+                <img src="images/pendant2.png" alt="Raven Skull Pendant side view" class="slide slide-b">
+            </div>
+            <div class="work-info">
+                <p class="work-tag" data-i18n="tag.print3d">3D PRINT</p>
+                <h3 data-i18n="work.pendant">RAVEN SKULL PENDANT</h3>
+                <p class="work-price" data-i18n="work.pendant.price">5,000 IQD</p>
+                <a href="https://wa.me/9647750401150?text=Hello%20SPACE%20TECH%2C%20I%20want%20to%20order%3A%20Raven%20Skull%20Pendant%20%285%2C000%20IQD%29" data-order="pendant" target="_blank" rel="noopener" class="work-order" data-i18n="work.order">ORDER ↗</a>
+            </div>
+        </div>
+
+        <div class="work-card">
+            <div class="work-photo">
+                <span data-i18n="gallery.soon">PHOTO COMING SOON</span>
+            </div>
+            <div class="work-info">
+                <p class="work-tag" data-i18n="tag.laserMetal">LASER / METAL</p>
+                <h3 data-i18n="work.pen">ENGRAVED PEN</h3>
+                <a href="https://wa.me/9647750401150?text=Hello%20SPACE%20TECH%2C%20I%20want%20to%20order%3A%20Engraved%20Pen" data-order="pen" target="_blank" rel="noopener" class="work-order" data-i18n="work.order">ORDER ↗</a>
+            </div>
+        </div>
+
+        <div class="work-card">
+            <div class="work-photo">
+                <span data-i18n="gallery.soon">PHOTO COMING SOON</span>
+            </div>
+            <div class="work-info">
+                <p class="work-tag" data-i18n="tag.laserWood">LASER / WOOD</p>
+                <h3 data-i18n="work.box">WOOD GIFT BOX</h3>
+                <a href="https://wa.me/9647750401150?text=Hello%20SPACE%20TECH%2C%20I%20want%20to%20order%3A%20Wood%20Gift%20Box" data-order="box" target="_blank" rel="noopener" class="work-order" data-i18n="work.order">ORDER ↗</a>
+            </div>
+        </div>
+
+        <div class="work-card">
+            <div class="work-photo">
+                <span data-i18n="gallery.soon">PHOTO COMING SOON</span>
+            </div>
+            <div class="work-info">
+                <p class="work-tag" data-i18n="tag.laserWood">LASER / WOOD</p>
+                <h3 data-i18n="work.keychain">NAME KEYCHAIN</h3>
+                <a href="https://wa.me/9647750401150?text=Hello%20SPACE%20TECH%2C%20I%20want%20to%20order%3A%20Name%20Keychain" data-order="keychain" target="_blank" rel="noopener" class="work-order" data-i18n="work.order">ORDER ↗</a>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+<!-- SPACE TECH - HOW WE WORK -->
+<section class="process" id="process">
+
+    <div class="process-heading">
+        <p data-i18n="process.tag">HOW WE WORK</p>
+        <h2 data-i18n-html="process.title">FROM IDEA<br><span>TO REALITY</span></h2>
+    </div>
+
+    <div class="process-steps">
+
+        <div class="step">
+            <div class="step-number">01</div>
+            <h3 data-i18n="step1.title">CHOOSE</h3>
+            <p data-i18n="step1.text">Pick a product from our gallery, or tell us your own idea.</p>
+        </div>
+
+        <div class="step">
+            <div class="step-number">02</div>
+            <h3 data-i18n="step2.title">SEND</h3>
+            <p data-i18n="step2.text">Send us the name, logo or design you want on WhatsApp.</p>
+        </div>
+
+        <div class="step">
+            <div class="step-number">03</div>
+            <h3 data-i18n="step3.title">RECEIVE</h3>
+            <p data-i18n="step3.text">We craft it with precision and deliver it to you.</p>
+        </div>
+
+    </div>
+
+</section>
     </main>
 
-    <!-- ROOMS SECTION -->
+    <section class="contact" id="contact">
+        <p class="section-tag" data-i18n="contact.tag">GET IN TOUCH</p>
 
-    <section class="rooms-section" id="rooms">
+        <h2 data-i18n-html="contact.title">LET'S BUILD<br><span>SOMETHING.</span></h2>
 
-        <div class="section-heading">
+        <p class="contact-text" data-i18n="contact.text">
+            Have an idea? Reach out to us directly and let's make it real.
+        </p>
 
-            <span>OUR ACCOMMODATION</span>
-
-            <h2>اكتشف غرفنا الفاخرة</h2>
-
-            <p>اختر الإقامة التي تناسب ذوقك وتطلعاتك.</p>
-
+        <div class="contact-links">
+            <a href="https://wa.me/9647750401150" target="_blank" rel="noopener" class="contact-btn" data-i18n="contact.whatsapp">
+                WHATSAPP ↗
+            </a>
+            <a href="https://instagram.com/k.5gx" target="_blank" rel="noopener" class="contact-btn" data-i18n="contact.instagram">
+                INSTAGRAM ↗
+            </a>
         </div>
-
-        <div class="rooms-container">
-
-            <!-- ROOM 1 -->
-
-            <div class="room-card">
-
-                <div class="room-image">
-
-                    <img
-                        src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=900"
-                        alt="Royal Suite">
-
-                </div>
-
-                <div class="room-info">
-
-                    <span class="room-type">ROYAL SUITE</span>
-
-                    <h3>الجناح الملكي</h3>
-
-                    <p>
-                        مساحة واسعة وتصميم فاخر لتجربة إقامة استثنائية.
-                    </p>
-
-                    <div class="room-footer">
-
-                        <span>250,000 د.ع / ليلة</span>
-
-                        <a href="#contact">التفاصيل ←</a>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-            <!-- ROOM 2 -->
-
-            <div class="room-card">
-
-                <div class="room-image">
-
-                    <img
-                        src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=900"
-                        alt="Deluxe Room">
-
-                </div>
-
-                <div class="room-info">
-
-                    <span class="room-type">DELUXE ROOM</span>
-
-                    <h3>الغرفة الفاخرة</h3>
-
-                    <p>
-                        راحة وأناقة مع تفاصيل مصممة بعناية.
-                    </p>
-
-                    <div class="room-footer">
-
-                        <span>150,000 د.ع / ليلة</span>
-
-                        <a href="#contact">التفاصيل ←</a>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-            <!-- ROOM 3 -->
-
-            <div class="room-card">
-
-                <div class="room-image">
-
-                    <img
-                        src="https://images.unsplash.com/photo-1582719508461-905c673771fd?w=900"
-                        alt="Classic Room">
-
-                </div>
-
-                <div class="room-info">
-
-                    <span class="room-type">CLASSIC ROOM</span>
-
-                    <h3>الغرفة الكلاسيكية</h3>
-
-                    <p>
-                        بساطة راقية وهدوء يمنحك إقامة مريحة.
-                    </p>
-
-                    <div class="room-footer">
-
-                        <span>100,000 د.ع / ليلة</span>
-
-                        <a href="#contact">التفاصيل ←</a>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-
     </section>
 
-<!-- SERVICES SECTION -->
+    <footer data-i18n="footer.text">
+        SPACE TECH © 2026 — BEYOND LIMITS
+    </footer>
 
-<section class="services-section" id="services">
+<!-- SPACE TECH - PRODUCT MODAL -->
 
-    <div class="section-heading">
+<div class="product-modal" id="productModal">
 
-        <span>OUR EXCLUSIVE SERVICES</span>
+    <div class="modal-box">
 
-        <h2>تجربة تتجاوز التوقعات</h2>
+        <button class="modal-close" id="modalClose">×</button>
 
-        <p>كل ما تحتاجه لإقامة مليئة بالراحة والرفاهية.</p>
+        <p class="modal-tag" data-i18n="modal.tag">SPACE TECH / COLLECTION</p>
 
-    </div>
+        <div class="modal-icon" id="modalIcon">✧</div>
 
-    <div class="services-container">
+        <h2 id="modalTitle">PRODUCT TITLE</h2>
 
-        <!-- SERVICE 1 -->
+        <p id="modalDescription">
+            Discover something beyond imagination.
+        </p>
 
-        <div class="service-card">
+        <div class="modal-line"></div>
 
-            <div class="service-image">
-                <img src="https://images.unsplash.com/photo-1572331165267-854da2b10ccc?w=800"
-                     alt="Swimming Pool">
-            </div>
+        <p class="modal-status" data-i18n="modal.status">AVAILABLE FOR CUSTOM DESIGN</p>
 
-            <div class="service-info">
-                <span>01</span>
-                <h3>المسبح الفاخر</h3>
-                <p>استمتع بأوقات من الاسترخاء والهدوء في مسبحنا الفاخر.</p>
-            </div>
-
-        </div>
-
-        <!-- SERVICE 2 -->
-
-        <div class="service-card">
-
-            <div class="service-image">
-                <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800"
-                     alt="Restaurant">
-            </div>
-
-            <div class="service-info">
-                <span>02</span>
-                <h3>المطعم الراقي</h3>
-                <p>اكتشف أشهى الأطباق بتجربة طعام استثنائية.</p>
-            </div>
-
-        </div>
-
-        <!-- SERVICE 3 -->
-
-        <div class="service-card">
-
-            <div class="service-image">
-                <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800"
-                     alt="Spa">
-            </div>
-
-            <div class="service-info">
-                <span>03</span>
-                <h3>مركز الاستجمام</h3>
-                <p>مساحة مثالية للاسترخاء وتجديد النشاط.</p>
-            </div>
-
-        </div>
-
-        <!-- SERVICE 4 -->
-
-        <div class="service-card">
-
-            <div class="service-image">
-                <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800"
-                     alt="Fitness Center">
-            </div>
-
-            <div class="service-info">
-                <span>04</span>
-                <h3>النادي الرياضي</h3>
-                <p>حافظ على نشاطك في صالة رياضية متكاملة.</p>
-            </div>
-
-        </div>
+        <a href="#contact" class="modal-action" data-i18n="modal.action">
+            REQUEST DETAILS ↗
+        </a>
 
     </div>
-
-</section>
-
-<!-- LUXE GALLERY SECTION -->
-
-<section class="gallery-section" id="gallery">
-
-    <div class="section-heading">
-        <span>OUR GALLERY</span>
-        <h2>اكتشف عالم الفخامة</h2>
-        <p>تفاصيل استثنائية، ومساحات صُممت لتمنحك الراحة.</p>
-    </div>
-
-    <div class="gallery-container">
-
-        <div class="gallery-item">
-            <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=900" alt="Luxury Hotel Room">
-            <div class="gallery-overlay">
-                <span>Luxury Room</span>
-            </div>
-        </div>
-
-        <div class="gallery-item">
-            <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=900" alt="Hotel Swimming Pool">
-            <div class="gallery-overlay">
-                <span>Swimming Pool</span>
-            </div>
-        </div>
-
-        <div class="gallery-item">
-            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=900" alt="Fine Dining">
-            <div class="gallery-overlay">
-                <span>Fine Dining</span>
-            </div>
-        </div>
-
-        <div class="gallery-item">
-            <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=900" alt="Luxury Spa">
-            <div class="gallery-overlay">
-                <span>Luxury Spa</span>
-            </div>
-        </div>
-
-        <div class="gallery-item">
-            <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=900" alt="Luxury Hotel">
-            <div class="gallery-overlay">
-                <span>Hotel Experience</span>
-            </div>
-        </div>
-
-        <div class="gallery-item">
-            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=900" alt="Modern Interior">
-            <div class="gallery-overlay">
-                <span>Modern Design</span>
-            </div>
-        </div>
-
-    </div>
-
-</section>
-
-<!-- GALLERY LIGHTBOX -->
-
-
-<div class="lightbox" id="lightbox">
-
-    <button class="lightbox-close" id="lightboxClose" aria-label="إغلاق">
-        &times;
-    </button>
-
-    <button class="lightbox-nav lightbox-prev" id="lightboxPrev">
-        &#10094;
-    </button>
-
-    <img src="" alt="Gallery Preview" id="lightboxImage">
-<div class="lightbox-counter" id="lightboxCounter">
-    1 / 6
-</div>
-    <button class="lightbox-nav lightbox-next" id="lightboxNext">
-        &#10095;
-    </button>
 
 </div>
 
+<!-- SPACE TECH - REQUEST FORM -->
 
-<!-- CONTACT & BOOKING SECTION -->
+<div class="request-modal" id="requestModal">
 
-<section class="contact-section" id="contact">
+    <div class="request-box">
 
-    <div class="section-heading">
-        <span>RESERVATION</span>
-        <h2>احجز إقامتك معنا</h2>
-        <p>ابدأ رحلتك نحو تجربة فندقية استثنائية</p>
+        <button class="request-close" id="requestClose">×</button>
+
+        <p class="request-tag" data-i18n="req.tag">SPACE TECH / CUSTOM REQUEST</p>
+
+        <h2 data-i18n-html="req.title">LET'S CREATE<br><span>YOUR IDEA.</span></h2>
+
+        <p class="request-description" data-i18n="req.desc">
+            Tell us what you imagine. Let's make it real.
+        </p>
+
+        <form id="requestForm">
+
+            <label for="customerName" data-i18n="req.name">YOUR NAME</label>
+            <input
+                type="text"
+                id="customerName"
+                placeholder="Enter your name"
+                data-i18n-placeholder="req.name.ph"
+                required
+            >
+
+            <label for="customerContact" data-i18n="req.contact">CONTACT INFORMATION</label>
+            <input
+                type="text"
+                id="customerContact"
+                placeholder="Email or phone number"
+                data-i18n-placeholder="req.contact.ph"
+                required
+            >
+
+            <label for="requestType" data-i18n="req.category">REQUEST CATEGORY</label>
+            <select id="requestType" required>
+                <option value="" data-i18n="req.opt.choose">Choose a category</option>
+                <option value="Design" data-i18n="req.opt.design">Design</option>
+                <option value="Technology" data-i18n="req.opt.tech">Technology</option>
+                <option value="Creation" data-i18n="req.opt.creation">Creation</option>
+                <option value="Custom Project" data-i18n="req.opt.custom">Custom Project</option>
+            </select>
+
+            <label for="ideaDescription" data-i18n="req.idea">DESCRIBE YOUR IDEA</label>
+            <textarea
+                id="ideaDescription"
+                placeholder="Describe what you want us to create..."
+                data-i18n-placeholder="req.idea.ph"
+                rows="4"
+                required
+            ></textarea>
+
+            <button type="submit" class="request-submit" data-i18n="req.submit">
+                SUBMIT REQUEST ↗
+            </button>
+
+        </form>
+
     </div>
 
-    <div class="contact-container">
-
-        <div class="contact-info">
-            <span class="contact-label">LUXE HOTEL</span>
-            <h2>رفاهية تليق بك</h2>
-            <p>
-                نحن هنا لمساعدتك في الحصول على إقامة مريحة
-                وتجربة لا تُنسى.
-            </p>
-
-            <div class="contact-detail">
-                <span>📍</span>
-                <p>الموقع: معلومات الفندق التجريبية</p>
-            </div>
-
-            <div class="contact-detail">
-                <span>☎</span>
-                <p>الهاتف: يضاف لاحقاً</p>
-            </div>
-
-            <div class="contact-detail">
-                <span>✉</span>
-                <p>البريد: يضاف لاحقاً</p>
-            </div>
-        </div>
-
-        <form class="booking-form" id="bookingForm">
-
-            <h3>طلب حجز جديد</h3>
-
-            <label for="guestName">الاسم الكامل</label>
-            <input type="text" id="guestName" placeholder="اكتب اسمك" required>
-
-            <label for="guestPhone">رقم الهاتف</label>
-            <input type="tel" id="guestPhone" placeholder="رقم الهاتف" required>
-
-            <div class="date-fields">
-                <div>
-                    <label for="checkIn">تاريخ الوصول</label>
-                    <input type="date" id="checkIn" required>
-                </div>
-
-                <div>
-                    <label for="checkOut">تاريخ المغادرة</label>
-                    <input type="date" id="checkOut" required>
-                </div>
-            </div>
-
-            <label for="roomType">نوع الغرفة</label>
-           
-<select id="roomType" required>
-    <option value="">اختر الغرفة</option>
-    <option value="Royal Suite">الجناح الملكي</option>
-    <option value="Deluxe Room">الغرفة الفاخرة</option>
-    <option value="Classic Room">الغرفة الكلاسيكية</option>
-</select>
-
-<div class="selected-room-price" id="selectedRoomPrice">
-    اختر نوع الغرفة لمعرفة السعر
 </div>
 
+<!-- REQUEST SUCCESS MESSAGE -->
 
-<!-- FOOTER SECTION -->
+<div class="success-modal" id="successModal">
+    <div class="success-box">
+        <div class="success-icon">✓</div>
 
-<footer class="site-footer">
+        <p class="success-tag" data-i18n="ok.tag">SPACE TECH / SUCCESS</p>
 
-    <div class="footer-content">
+        <h2 data-i18n-html="ok.title">REQUEST<br><span>RECEIVED!</span></h2>
 
-        <div class="footer-brand">
-            <h2>LUXE <span>HOTEL</span></h2>
-            <p>حيث تلتقي الفخامة بالراحة، لتصنع تجربة إقامة استثنائية.</p>
-        </div>
+        <p data-i18n="ok.text">
+            Your request has been recorded successfully.
+            Thank you for choosing SPACE TECH.
+        </p>
 
-        <div class="footer-links">
-            <h3>روابط سريعة</h3>
-            <a href="#home">الرئيسية</a>
-            <a href="#rooms">الغرف</a>
-            <a href="#services">الخدمات</a>
-            <a href="#contact">الحجز والتواصل</a>
-        </div>
-
-        <div class="footer-note">
-            <h3>تجربة فندقية مميزة</h3>
-            <p>تصميم وتطوير بواسطة SPACE TECH</p>
-            <span>DEMO WEBSITE</span>
-        </div>
-
+        <button id="successClose" data-i18n="ok.btn">
+            CONTINUE EXPLORING
+        </button>
     </div>
+</div>
 
-    <div class="footer-bottom">
-        <p>© 2026 LUXE HOTEL. جميع الحقوق محفوظة.</p>
-        <p>Designed by SPACE TECH</p>
-    </div>
-
-</footer>
-
-<!-- BACK TO TOP BUTTON -->
-
-<button id="backToTop" class="back-to-top" aria-label="العودة إلى الأعلى">
-    ↑
-</button>
-
-    <!-- JAVASCRIPT -->
-
-    <script src="script.js"></script>
-
+    <!-- JavaScript -->
+    <script src="js/script.js"></script>
+    <script src="js/lang.js"></script>
 </body>
-
 </html>
